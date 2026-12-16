@@ -1,0 +1,4 @@
+interface:
+  display_name: "马赛克文字还原与核验"
+  short_description: "分析中文截图的色块和残留笔画，重排候选文字并核对换行与公开来源"
+  default_prompt: "用 $recover-mosaic-text 核对这张图里的文字，检查多次涂抹，标出能确定、推断和无法判断的部分。"
